@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Flappy Bird - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Flappy Bird</div>
+      <nav class="gh-nav">
+        <button class="btn ghost" onclick="window.location.href='/'">Back</button>
+      </nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Score: <span id="score">0</span></div>
+          <canvas id="game" width="400" height="500"></canvas>
+          <div style="margin-top: 0.5rem; display: flex; gap: 0.5rem">
+            <button id="btn-restart" class="btn primary">Restart</button>
+          </div>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <div id="gh-page-loader" class="gh-page-loader">
+      <div class="gh-loader-logo">Flappy Bird</div>
+      <div class="gh-loader-spinner"></div>
+    </div>
+    <div id="toast" class="gh-toast hidden"></div>
+    <script src="/js/api.js"></script>
+    <script src="/js/game-ui.js"></script>
+    <script src="/games/flappybird/flappy.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Snake Battle - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Snake Battle</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">You: <span id="s1">0</span> — Bot: <span id="s2">0</span></div>
+          <canvas id="game" width="400" height="400"></canvas>
+          <p style="margin-top:0.5rem;font-size:0.85rem;color:#9ca3af">Mũi tên điều khiển. Ăn táo, tránh đuôi & bot.</p>
+          <button id="btn-restart" class="btn primary" style="margin-top:0.5rem">Restart</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/snake-battle/snake-battle.js"></script>
+  </body>
+</html>

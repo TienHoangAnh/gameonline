@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tài khoản - Xả Stress Online</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="dark">
+    <div id="gh-page-loader" class="gh-page-loader">
+      <div class="gh-loader-logo">Xả Stress Online</div>
+      <div class="gh-loader-spinner"></div>
+    </div>
+    <div id="app" class="gh-page-content">
+      <header class="gh-header">
+        <a href="/" class="gh-logo">Xả Stress Online</a>
+        <nav class="gh-nav">
+          <span id="gh-username" class="gh-user-info"></span>
+          <a id="link-profile" href="/profile.html" class="btn ghost hidden">Tài khoản</a>
+          <button id="btn-login" class="btn ghost">Đăng nhập</button>
+          <button id="btn-register" class="btn primary">Đăng ký</button>
+          <button id="btn-logout" class="btn ghost hidden">Đăng xuất</button>
+        </nav>
+      </header>
+
+      <main class="gh-main gh-profile-main">
+        <h1 class="gh-profile-title">Thông tin tài khoản</h1>
+
+        <section class="gh-profile-section">
+          <h2>Thông tin cá nhân</h2>
+          <form id="profile-form" class="gh-profile-form">
+            <label>Email (đăng nhập)</label>
+            <input id="profile-email" class="input" type="email" readonly />
+            <label>Số điện thoại</label>
+            <input id="profile-phone" class="input" type="tel" placeholder="Số điện thoại" />
+            <label>Giới tính</label>
+            <select id="profile-gender" class="select">
+              <option value="">-- Chọn --</option>
+              <option value="male">Nam</option>
+              <option value="female">Nữ</option>
+              <option value="other">Khác</option>
+            </select>
+            <label>Ngày sinh</label>
+            <input id="profile-dob" class="input" type="date" />
+            <label>Địa chỉ</label>
+            <textarea id="profile-address" class="input gh-textarea" rows="1" placeholder="Địa chỉ"></textarea>
+            <p class="gh-profile-hint">*chỉnh sửa trực tiếp và nhấn lưu thông tin</p>
+            <button type="submit" class="btn primary">Lưu thông tin</button>
+          </form>
+        </section>
+
+        <div class="gh-profile-row">
+          <section class="gh-profile-section">
+            <h2>Lịch sử chơi game</h2>
+            <div id="profile-history" class="gh-profile-history">
+              <p class="gh-muted">Đang tải...</p>
+            </div>
+            <p class="gh-profile-hint">Xóa lịch sử để giải phóng bộ nhớ.</p>
+            <button type="button" id="btn-clear-history" class="btn ghost">Xóa lịch sử chơi</button>
+          </section>
+
+          <section class="gh-profile-section">
+            <h2>Game yêu thích</h2>
+            <div id="profile-favorites" class="gh-profile-favorites">
+              <p class="gh-muted">Đang tải...</p>
+            </div>
+            <p class="gh-profile-hint">Thêm game yêu thích từ trang chủ (nút trái tim trên mỗi game).</p>
+          </section>
+        </div>
+      </main>
+      <div id="toast" class="gh-toast hidden"></div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/game-ui.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/profile.js"></script>
+  </body>
+</html>

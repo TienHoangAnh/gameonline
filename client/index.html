@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Xả Stress Online</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="dark">
+    <div id="gh-page-loader" class="gh-page-loader">
+      <div class="gh-loader-logo">Xả Stress Online</div>
+      <div class="gh-loader-spinner"></div>
+    </div>
+    <div id="app" class="gh-page-content">
+      <header class="gh-header">
+        <div class="gh-logo">Xả Stress Online</div>
+        <nav class="gh-nav">
+          <a id="gh-username" href="/profile.html" class="gh-user-info gh-username-link" style="display: none;"></a>
+          <span id="gh-username-fallback" class="gh-user-info"></span>
+          <a id="link-profile" href="/profile.html" class="btn ghost hidden">Tài khoản</a>
+          <button id="btn-login" class="btn ghost">Đăng nhập</button>
+          <button id="btn-register" class="btn primary">Đăng ký</button>
+          <button id="btn-logout" class="btn ghost hidden">Đăng xuất</button>
+        </nav>
+      </header>
+
+      <main class="gh-main">
+        <section class="gh-hero">
+          <h1>Xả Stress Online</h1>
+          <p>Arcade, Puzzle và Multiplayer mini games. Không cần cài đặt.</p>
+        </section>
+
+        <section class="gh-games">
+          <div class="gh-games-header">
+            <h2>Thư viện game</h2>
+            <select id="filter-category" class="select">
+              <option value="all">Tất cả danh mục</option>
+              <option value="Arcade">Arcade</option>
+              <option value="Puzzle">Puzzle</option>
+              <option value="Casual">Vui nhộn</option>
+              <option value="Board">Bảng</option>
+              <option value="Quiz">Trắc nghiệm</option>
+              <option value="Multiplayer">Nhiều người chơi</option>
+              <option value="3D Games">3D Games</option>
+            </select>
+          </div>
+          <div id="game-grid" class="gh-game-grid"></div>
+        </section>
+      </main>
+      <div id="toast" class="gh-toast hidden"></div>
+      <div id="modal-auth" class="gh-modal hidden">
+        <div class="gh-modal-content">
+          <h3 id="modal-auth-title">Đăng nhập</h3>
+          <input id="auth-username" class="input" placeholder="Username" />
+          <input id="auth-email" class="input" placeholder="Email" />
+          <input
+            id="auth-password"
+            class="input"
+            placeholder="Password"
+            type="password"
+          />
+          <div class="gh-modal-actions">
+            <button id="auth-submit" class="btn primary">Submit</button>
+            <button id="auth-cancel" class="btn ghost">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/game-ui.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/auth.js"></script>
+  </body>
+</html>
+

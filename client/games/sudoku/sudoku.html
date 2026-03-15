@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sudoku - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .sudoku-grid { display: grid; grid-template-columns: repeat(9, 32px); grid-template-rows: repeat(9, 32px); gap: 0; border: 2px solid #334155; }
+      .sudoku-cell { width: 32px; height: 32px; text-align: center; font-size: 14px; border: 1px solid #475569; background: #1e293b; color: #e5e7eb; }
+      .sudoku-cell.fixed { color: #38bdf8; }
+      .sudoku-cell.error { background: #7f1d1d; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Sudoku</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Chọn ô rồi gõ số 1-9. Backspace xóa.</div>
+          <div class="sudoku-grid" id="grid"></div>
+          <button id="btn-restart" class="btn primary" style="margin-top:0.5rem">New Game</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Rules</h3>
+          <p>Điền 1-9 mỗi hàng, cột và ô 3x3 không trùng.</p>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/sudoku/sudoku.js"></script>
+  </body>
+</html>

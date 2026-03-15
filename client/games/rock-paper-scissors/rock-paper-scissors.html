@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Rock Paper Scissors - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .rps-choices { display: flex; gap: 1rem; margin: 1rem 0; }
+      .rps-btn { font-size: 2.5rem; padding: 1rem; cursor: pointer; border-radius: 12px; background: #1e293b; border: 2px solid #334155; }
+      .rps-btn:hover { border-color: #38bdf8; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Rock Paper Scissors</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Wins: <span id="wins">0</span> | Losses: <span id="losses">0</span></div>
+          <p id="result" style="min-height:2rem;margin:0.5rem 0"></p>
+          <div class="rps-choices">
+            <button class="rps-btn" data-choice="0">✊</button>
+            <button class="rps-btn" data-choice="1">✋</button>
+            <button class="rps-btn" data-choice="2">✌️</button>
+          </div>
+          <p style="font-size:0.85rem;color:#9ca3af">Rock, Paper, Scissors — chơi vs bot</p>
+          <button id="btn-restart" class="btn primary" style="margin-top:0.5rem">Reset score</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard (wins)</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/rock-paper-scissors/rock-paper-scissors.js"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Game - GameHub</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .gh-coming-soon { text-align: center; padding: 3rem 1rem; }
+      .gh-coming-soon h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+      .gh-coming-soon p { color: #9ca3af; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo" id="game-title">Game</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-coming-soon">
+        <h1 id="game-name">Game</h1>
+        <p>Coming soon. We're building this game.</p>
+        <button class="btn primary" onclick="window.location.href='/'">Back to Home</button>
+      </div>
+    </main>
+    <script>
+      (function() {
+        var path = window.location.pathname;
+        var match = path.match(/\/games\/([^/]+)\//);
+        var slug = match ? match[1] : 'Game';
+        var name = slug.replace(/-/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+        if (slug === '2048') name = '2048';
+        if (slug === '3d-maze-escape') name = '3D Maze Escape';
+        document.getElementById('game-title').textContent = name;
+        document.getElementById('game-name').textContent = name;
+        document.title = name + ' - GameHub';
+      })();
+    </script>
+  </body>
+</html>

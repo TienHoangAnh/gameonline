@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Word Battle - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Word Battle</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Score: <span id="score">0</span> | Time: <span id="time">60</span>s — Gõ từ có 4+ chữ cái, Enter gửi</div>
+          <input type="text" id="input" class="input" placeholder="Type a word (4+ letters)" style="max-width:280px;margin:0.5rem 0" />
+          <p id="used" style="font-size:0.85rem;color:#9ca3af;min-height:1.5rem"></p>
+          <button id="btn-restart" class="btn primary" style="margin-top:0.5rem">Restart</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/word-battle/word-battle.js"></script>
+  </body>
+</html>

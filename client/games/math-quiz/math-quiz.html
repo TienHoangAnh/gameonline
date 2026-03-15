@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Math Quiz - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Math Quiz</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Score: <span id="score">0</span> | Time: 30s</div>
+          <p id="question" style="font-size:1.5rem;margin:1rem 0"></p>
+          <input type="number" id="answer" class="input" placeholder="Answer" style="max-width:120px" />
+          <button id="btn-submit" class="btn primary" style="margin-top:0.5rem">Submit</button>
+          <button id="btn-restart" class="btn ghost" style="margin-top:0.5rem">Restart</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/math-quiz/math-quiz.js"></script>
+  </body>
+</html>

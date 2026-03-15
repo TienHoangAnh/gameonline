@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Minesweeper - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .mine-grid { display: grid; grid-template-columns: repeat(9, 32px); gap: 2px; }
+      .mine-cell { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; font-size: 12px; background: #334155; color: #e5e7eb; cursor: pointer; border-radius: 4px; }
+      .mine-cell.revealed { background: #1e293b; cursor: default; }
+      .mine-cell.mine { background: #ef4444; }
+      .mine-cell.flag { color: #eab308; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Minesweeper</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Mines: 10. Right-click đặt gỡ cờ.</div>
+          <div class="mine-grid" id="grid"></div>
+          <button id="btn-restart" class="btn primary" style="margin-top:0.5rem">Restart</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard (thời gian thắng)</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/minesweeper/minesweeper.js"></script>
+  </body>
+</html>

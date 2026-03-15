@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reaction Speed Test - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .reaction-box { width: 300px; height: 200px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; cursor: pointer; user-select: none; transition: background 0.15s; }
+      .reaction-box.wait { background: #1e293b; color: #9ca3af; }
+      .reaction-box.ready { background: #38bdf8; color: #0f172a; }
+      .reaction-box.too-early { background: #ef4444; color: #fff; }
+      .reaction-box.result { background: #22c55e; color: #fff; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Reaction Speed Test</div>
+      <nav class="gh-nav">
+        <button class="btn ghost" onclick="window.location.href='/'">Back</button>
+      </nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Best: <span id="best">--</span> ms | Last: <span id="last">--</span> ms</div>
+          <div class="reaction-box wait" id="box">Click to start, then wait for green...</div>
+          <div style="margin-top: 0.5rem">
+            <button id="btn-restart" class="btn primary">New round</button>
+          </div>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard (fastest ms)</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/reaction-speed-test/reaction-speed-test.js"></script>
+  </body>
+</html>

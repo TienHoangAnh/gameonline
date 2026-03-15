@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chess - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .chess-board { display: grid; grid-template-columns: repeat(8, 45px); }
+      .chess-cell { width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; font-size: 28px; cursor: pointer; }
+      .chess-cell.dark { background: #334155; }
+      .chess-cell.light { background: #1e293b; }
+      .chess-cell.selected { outline: 2px solid #38bdf8; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Chess (simplified)</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Status: <span id="status">Your turn (White)</span></div>
+          <div class="chess-board" id="board"></div>
+          <button id="btn-restart" class="btn primary" style="margin-top:0.5rem">Restart</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <p>Simplified: move & capture. White = bạn.</p>
+          <h3>Leaderboard</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/chess/chess.js"></script>
+  </body>
+</html>

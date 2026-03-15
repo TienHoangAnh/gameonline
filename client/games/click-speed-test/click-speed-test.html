@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Click Speed Test - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .click-area { width: 280px; height: 200px; border-radius: 12px; background: #1e293b; color: #38bdf8; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; user-select: none; border: 2px solid #334155; }
+      .click-area.running { background: #0ea5e9; color: #fff; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Click Speed Test</div>
+      <nav class="gh-nav">
+        <button class="btn ghost" onclick="window.location.href='/'">Back</button>
+      </nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Clicks: <span id="clicks">0</span> | Time: <span id="time">5</span>s</div>
+          <div class="click-area" id="area">Click to start 5 seconds!</div>
+          <div style="margin-top: 0.5rem">
+            <button id="btn-restart" class="btn primary">Restart</button>
+          </div>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard (CPS)</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/click-speed-test/click-speed-test.js"></script>
+  </body>
+</html>

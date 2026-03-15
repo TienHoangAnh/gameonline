@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Memory Card - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 340px; }
+      .memory-card { aspect-ratio: 1; border-radius: 8px; background: #334155; color: #38bdf8; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700; cursor: pointer; user-select: none; }
+      .memory-card.flipped { background: #1e293b; color: #e5e7eb; }
+      .memory-card.matched { opacity: 0.5; cursor: default; }
+    </style>
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Memory Card</div>
+      <nav class="gh-nav">
+        <button class="btn ghost" onclick="window.location.href='/'">Back</button>
+      </nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Moves: <span id="moves">0</span></div>
+          <div class="memory-grid" id="grid"></div>
+          <div style="margin-top: 0.5rem">
+            <button id="btn-restart" class="btn primary">Restart</button>
+          </div>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard (ít nước nhất)</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/memory-card/memory-card.js"></script>
+  </body>
+</html>

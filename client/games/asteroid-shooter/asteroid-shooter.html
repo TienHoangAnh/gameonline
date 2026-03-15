@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Asteroid Shooter - GameHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="dark">
+    <header class="gh-header">
+      <div class="gh-logo">Asteroid Shooter</div>
+      <nav class="gh-nav"><button class="btn ghost" onclick="window.location.href='/'">Back</button></nav>
+    </header>
+    <main class="gh-main">
+      <div class="gh-game-layout">
+        <section class="gh-game-panel">
+          <div class="gh-score">Score: <span id="score">0</span></div>
+          <canvas id="game" width="400" height="450"></canvas>
+          <p style="margin-top:0.5rem;font-size:0.85rem;color:#9ca3af">Mũi tên hoặc WASD: di chuyển · Tự động bắn thẳng lên</p>
+          <button id="btn-restart" class="btn primary" style="margin-top:0.5rem">Restart</button>
+        </section>
+        <aside class="gh-game-meta-panel">
+          <h3>Leaderboard</h3>
+          <ul id="leaderboard" class="gh-leaderboard-list"></ul>
+        </aside>
+      </div>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/games/asteroid-shooter/asteroid-shooter.js"></script>
+  </body>
+</html>
